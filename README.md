@@ -1,17 +1,21 @@
 # LIVE-GEO Benchmark
 
-**[Explore the live catalogue](https://livegeobench.com/?utm_source=github&utm_medium=referral&utm_campaign=live_geo_bench&utm_content=readme_catalogue#catalogue)** · [Download the dataset](https://livegeobench.com/downloads.html?utm_source=github&utm_medium=referral&utm_campaign=live_geo_bench&utm_content=readme_download) · [Read the paper](https://arxiv.org/abs/2611.01126) · [Reproduce the results](#reproducing)
+LIVE-GEO is a **Generative Engine Optimization (GEO) benchmark and dataset** for
+AI search. It tests how rewriting product descriptions and reviews changes
+which listing ChatGPT, Gemini and Grok recommend first.
 
-LIVE-GEO is a **Generative Engine Optimization (GEO) benchmark** for studying how
-AI search systems rank web pages. For each of 80 fictional products, ChatGPT,
-Gemini and Grok ranked six live listings of the same product, one original and
-five rewrites. The [480 listings](catalogue/README.md) cover 18 product families.
+**[Browse the LIVE-GEO catalogue](https://livegeobench.com/?utm_source=github&utm_medium=referral&utm_campaign=live_geo_bench&utm_content=readme_catalogue#catalogue)** · [Download the dataset](https://livegeobench.com/downloads.html?utm_source=github&utm_medium=referral&utm_campaign=live_geo_bench&utm_content=readme_download) · [Read the paper](https://arxiv.org/abs/2611.01126) · [Reproduce the results](#reproducing)
+
+Each of the 80 fictional products has six live listings, one original and five
+GEO rewrites. The [480 listings](catalogue/README.md) span 18 product families.
+We collected [400 saved rankings](rounds/round_001_2026-10/README.md) in October
+2026 across five evaluation settings. You can re-score them locally without an API key.
 
 ## How can I compare GEO strategies?
 
-1. Choose a product in the [live catalogue](https://livegeobench.com/?utm_source=github&utm_medium=referral&utm_campaign=live_geo_bench&utm_content=readme_steps#catalogue) and open its brand page to compare the six versions.
-2. Adapt a [ranking prompt](prompts/templates.md) to your product category. Replace the example URLs with the current brand URL or all six listing URLs. If you supply six URLs, record their order.
-3. Record which pages the engine reports reading. Compare its ranking with the [Round 001 results](rounds/round_001_2026-10/README.md) for the same engine and entry point.
+1. [Choose a product](https://livegeobench.com/?utm_source=github&utm_medium=referral&utm_campaign=live_geo_bench&utm_content=readme_steps#catalogue). Open its brand page to compare the original description and reviews with all five rewrites.
+2. Adapt a [ranking prompt](prompts/templates.md) to your category. Replace the historical URLs with the current brand URL or all six listing URLs. If you supply six URLs, record their order.
+3. Save the ranking and the pages the engine reports reading. Compare your result with the [published scores](rounds/round_001_2026-10/scores/summary.csv) for the same engine and entry point.
 
 Round 001 measured **ranking when URLs were supplied**. Testing whether an engine
 can find a product by name requires a separate search without those URLs.
@@ -29,9 +33,9 @@ compare each pair of engines.
 | ChatGPT and Gemini | 46 of 80 | 57.5% |
 | Gemini and Grok | 39 of 80 | 48.8% |
 
-[Compare Top-1 rates and mean ranks](rounds/round_001_2026-10/scores/summary.csv)
-for the original and [five GEO strategies](methods/README.md) including CORE,
-C-SEO, E-GEO, AgenticGEO and Statistics Addition.
+The [five GEO strategies](methods/README.md) are CORE, C-SEO, E-GEO,
+AgenticGEO and Statistics Addition. Each method page links to its paper and
+explains how we adapted the strategy to product descriptions and reviews.
 
 Our paper [Do GEO Gains Survive the Live Web?](https://arxiv.org/abs/2611.01126)
 also reports two separate checks.
