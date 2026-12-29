@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use the LIVE-GEO benchmark, dataset or evaluation code, please cite the paper below."
+title: "LIVE-GEO Benchmark"
+type: dataset
+authors:
+  - name: "LIVE-GEO contributors"
+repository-code: "https://github.com/zack-kong/live-geo-bench"
+url: "https://livegeobench.com/"
+abstract: "A Generative Engine Optimization benchmark with 480 live product listings, evaluation prompts and saved rankings from ChatGPT, Gemini and Grok."
+keywords:
+  - Generative Engine Optimization
+  - AI search
+  - product ranking
+  - benchmark
+preferred-citation:
+  type: article
+  title: "Do GEO Gains Survive the Live Web? Evaluating In-the-Wild Visibility Gains of Generative Engine Optimization via LIVE-GEO"
+  authors:
+    - family-names: Kong
+      given-names: Runze
+    - family-names: Jin
+      given-names: Haibo
+    - family-names: Yu
+      given-names: Xucheng
+    - family-names: Wang
+      given-names: Xiaoqi
+    - family-names: Zeng
+      given-names: Huimin
+    - family-names: Wang
+      given-names: Haohan
+  journal: "arXiv preprint arXiv:2611.01126"
+  year: 2026
+  doi: "10.48550/arXiv.2611.01126"
+  url: "https://arxiv.org/abs/2611.01126"
